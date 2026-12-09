@@ -1,0 +1,47 @@
+name: Website Security Audit
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  security-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check for accidentally committed secrets
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate Vercel security headers
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f vercel.json
+          grep -q 'Strict-Transport-Security' vercel.json
+          grep -q 'X-Content-Type-Options' vercel.json
+          grep -q 'X-Frame-Options' vercel.json
+          grep -q 'Content-Security-Policy' vercel.json
+          grep -q 'object-src' vercel.json
+
+      - name: Reject private-key material
+        shell: bash
+        run: |
+          set -euo pipefail
+          if grep -RInE --exclude-dir=.git --exclude='security-audit.yml' '-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----' .; then
+            echo 'Private-key material detected in repository files.' >&2
+            exit 1
+          fi
