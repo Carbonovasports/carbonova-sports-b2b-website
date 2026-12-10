@@ -1,51 +1,69 @@
 {
   "cleanUrls": false,
+  "redirects": [
+    { "source": "/blog/soft-medium-hard-eva-oem-padel-rackets", "destination": "/blog/soft-medium-hard-eva-oem-padel-rackets.html", "permanent": true },
+    { "source": "/product-padel-18k-teardrop", "destination": "/product-padel-18k-teardrop.html", "permanent": true },
+    { "source": "/blog/pickleball-paddle-delamination-core-crush-guide", "destination": "/blog/pickleball-paddle-delamination-core-crush-guide.html", "permanent": true },
+    { "source": "/product-gen5-mpp-foam", "destination": "/product-gen5-mpp-foam.html", "permanent": true },
+    { "source": "/product-padel-custom-lime", "destination": "/product-padel-custom-lime.html", "permanent": true },
+    { "source": "/blog/oem-manufacturer-guide", "destination": "/blog/oem-manufacturer-guide.html", "permanent": true },
+    { "source": "/blog/padel-oem-development-process", "destination": "/blog/padel-oem-development-process.html", "permanent": true },
+    { "source": "/product-knowledge", "destination": "/product-knowledge.html", "permanent": true },
+    { "source": "/product-padel-glassfiber", "destination": "/product-padel-glassfiber.html", "permanent": true },
+    { "source": "/blog/factory-vs-trading-company", "destination": "/blog/factory-vs-trading-company.html", "permanent": true },
+    { "source": "/product-gen4-pro", "destination": "/product-gen4-pro.html", "permanent": true },
+    { "source": "/oem", "destination": "/oem.html", "permanent": true },
+    { "source": "/buyer-faq", "destination": "/buyer-faq.html", "permanent": true },
+    { "source": "/product-gen4-pro-honeycomb", "destination": "/product-gen4-pro-honeycomb.html", "permanent": true },
+    { "source": "/product-cristal-grit", "destination": "/product-cristal-grit.html", "permanent": true },
+    { "source": "/product-padel-18k-custom", "destination": "/product-padel-18k-custom.html", "permanent": true },
+    { "source": "/blog/t700-vs-fiberglass", "destination": "/blog/t700-vs-fiberglass.html", "permanent": true },
+    { "source": "/blog/titanium-paddle-guide", "destination": "/blog/titanium-paddle-guide.html", "permanent": true },
+    { "source": "/about", "destination": "/about.html", "permanent": true },
+    { "source": "/blog/thermoformed-guide", "destination": "/blog/thermoformed-guide.html", "permanent": true },
+    { "source": "/blog", "destination": "/blog.html", "permanent": true },
+    { "source": "/quality", "destination": "/quality.html", "permanent": true },
+    { "source": "/blog/usapa-certification-guide", "destination": "/blog/usapa-certification-guide.html", "permanent": true },
+    { "source": "/product-gen5-tfp-foam", "destination": "/product-gen5-tfp-foam.html", "permanent": true },
+    { "source": "/product-padel-orange", "destination": "/product-padel-orange.html", "permanent": true },
+    { "source": "/product-padel-kids", "destination": "/product-padel-kids.html", "permanent": true },
+    { "source": "/blog/3k-vs-12k-vs-18k-carbon-padel-rackets", "destination": "/blog/3k-vs-12k-vs-18k-carbon-padel-rackets.html", "permanent": true },
+    { "source": "/blog/t700-vs-t800-carbon-fiber", "destination": "/blog/t700-vs-t800-carbon-fiber.html", "permanent": true },
+    { "source": "/t700-vs-t800-carbon-fiber.html", "destination": "/blog/t700-vs-t800-carbon-fiber.html", "permanent": true },
+    { "source": "/terms", "destination": "/terms.html", "permanent": true },
+    { "source": "/product-gen4-aequora", "destination": "/product-gen4-aequora.html", "permanent": true },
+    { "source": "/blog/aramid-vs-carbon", "destination": "/blog/aramid-vs-carbon.html", "permanent": true },
+    { "source": "/manufacturer-profile", "destination": "/manufacturer-profile.html", "permanent": true },
+    { "source": "/custom-padel-racket-manufacturer", "destination": "/custom-padel-racket-manufacturer.html", "permanent": true },
+    { "source": "/private-label-pickleball-paddles", "destination": "/private-label-pickleball-paddles.html", "permanent": true },
+    { "source": "/blog/pickleball-paddle-factory-verification-guide", "destination": "/blog/pickleball-paddle-factory-verification-guide.html", "permanent": true },
+    { "source": "/padel", "destination": "/padel.html", "permanent": true },
+    { "source": "/product-pp-honeycomb", "destination": "/product-pp-honeycomb.html", "permanent": true },
+    { "source": "/blog/pickleball-moq-guide", "destination": "/blog/pickleball-moq-guide.html", "permanent": true },
+    { "source": "/products", "destination": "/products.html", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        {
-          "key": "Strict-Transport-Security",
-          "value": "max-age=31536000; includeSubDomains"
-        },
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "SAMEORIGIN"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "camera=(), microphone=(), geolocation=()"
-        },
-        {
-          "key": "Content-Security-Policy",
-          "value": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
-        }
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+        { "key": "Content-Security-Policy", "value": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'" }
       ]
     },
     {
       "source": "/assets/(.*)",
       "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     },
     {
       "source": "/(.*)\\.(jpg|jpeg|png|webp|svg|gif|mp4|webm|css|js|woff2|ttf)",
       "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     }
   ]
